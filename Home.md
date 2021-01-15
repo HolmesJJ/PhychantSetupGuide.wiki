@@ -1,4 +1,4 @@
-## Set Up backend system
+## Set Up backend system on Azure Virtual Machines
 
 Prerequisite
 * Windows Server 2019
@@ -35,4 +35,14 @@ Note:
 3. Click **Edit**
 4. Click **Add**
 5. Enter **Everyone**
-6. Click "Apply"
+6. Click **Apply**
+
+### Step 5: Test the system
+Try the link http://localhost/swagger/ui/index
+
+### Step 6: Set up the Azure Virtual Machines so that the system is public to everyone
+
+## Install APP
+
+Prerequisite
+* app-debug.apk
