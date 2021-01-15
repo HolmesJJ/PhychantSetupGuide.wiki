@@ -3,8 +3,8 @@
 Prerequisite
 * Windows Server 2019
 * SQL Server 2016
-* Deployment Files
-* Databse Files enactus.mdf enactus_log.ldf
+* Deployment Files **Publish.zip**
+* Databse Files **enactus.mdf** **enactus_log.ldf**
 
 ### Step 1: Install IIS in Windows Server 2019
 [Installation Guide](https://www.youtube.com/watch?v=HdJo3OumrGo)
@@ -12,9 +12,23 @@ Prerequisite
 ### Step 2: Install SQL Server 2016
 [Installation Guide](https://www.youtube.com/watch?v=zk-FnngDy0k)
 
-Please take note that need to select Mixed Mode, setup password **199610240As** and **Add current user**
+Note: 
+* Need to select **Mixed Mode**, setup password **199610240As** and **Add current user** <br><br>
 ![Mixed Mode](https://user-images.githubusercontent.com/62185825/104738353-619c5d80-5780-11eb-9bef-3b08a355109d.png)
 
 ### Step 3: Import Database
-Attch the database files enactus.mdf enactus_log.ldf <br>
+Attch the database files **enactus.mdf** **enactus_log.ldf** <br>
 [Database Attachment Guide](https://www.youtube.com/watch?v=zUdNyw4r5Tc)
+
+### Step 4: Deploy Publish Folder
+https://youtu.be/qDoeM2TI0Hk?t=223
+[Deployment Guide](https://www.youtube.com/watch?v=qDoeM2TI0Hk&t=223)
+Note:
+* The **Physical path** should be the path of the **Publish** Folder
+* For the **permission** issue, please follow the steps below: 
+1. Right click **Publish** Folder
+2. Select **Property**
+3. Click **Edit**
+4. Click **Add**
+5. Enter **Everyone**
+6. Click "Apply"
