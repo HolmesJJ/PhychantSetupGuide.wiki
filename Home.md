@@ -21,6 +21,10 @@ Note:
 Attch the database files **enactus.mdf** **enactus_log.ldf** <br>
 [Database Attachment Guide](https://www.youtube.com/watch?v=zUdNyw4r5Tc)
 
+If the import database unsuccessfully, can write Query Language to create database
+```
+```
+
 ### Step 4: Deploy Publish Folder
 https://youtu.be/qDoeM2TI0Hk?t=223
 [Deployment Guide](https://www.youtube.com/watch?v=qDoeM2TI0Hk&t=223)
