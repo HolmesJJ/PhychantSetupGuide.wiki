@@ -45,10 +45,19 @@ Try the link http://localhost/swagger/ui/index
 ## Install APP
 
 Prerequisite
-* app-debug.apk
+* app-debug1.apk for Azure Address
+* app-debug2.apk for Backup Address
 
 ### Install the APP on the android device, make sure all the permissions are allowed
 
 Note:
 * **It is impossblie to turn on the both front and back cameras on the android device at the same time**, so the **Object Detection Feature** require an **Type-C external camera**. Once the Type-C external camera is plugged in, the Object Detection Feature will be activated
 * **Muscle Sensor Feature** require the **Muscle Sensor Kits** created by us
+
+## Server Address
+
+Azure Address: http://
+
+Due to the faster consumption of Azure Credits, we have also set up a backup server
+
+Backup Address: http://
