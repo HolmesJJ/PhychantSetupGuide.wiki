@@ -45,8 +45,8 @@ Try the link http://localhost/swagger/ui/index
 ## Install APP
 
 Prerequisite
-* app-debug1.apk for Azure Address
-* app-debug2.apk for Backup Address
+* **app-debug1.apk** for Azure Address
+* **app-debug2.apk** for Backup Address
 
 ### Install the APP on the android device, make sure all the permissions are allowed
 
