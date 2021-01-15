@@ -13,7 +13,8 @@ Prerequisite
 [Installation Guide](https://www.youtube.com/watch?v=zk-FnngDy0k)
 
 Note: 
-* Need to select **Mixed Mode**, setup password **199610240As** and **Add current user** <br><br>
+* Need to select **Mixed Mode**, setup password **199610240As** and **Add current user**
+<br><br>
 ![Mixed Mode](https://user-images.githubusercontent.com/62185825/104738353-619c5d80-5780-11eb-9bef-3b08a355109d.png)
 
 ### Step 3: Import Database
@@ -23,8 +24,11 @@ Attch the database files **enactus.mdf** **enactus_log.ldf** <br>
 ### Step 4: Deploy Publish Folder
 https://youtu.be/qDoeM2TI0Hk?t=223
 [Deployment Guide](https://www.youtube.com/watch?v=qDoeM2TI0Hk&t=223)
+<br>
 Note:
 * The **Physical path** should be the path of the **Publish** Folder
+<br><br>
+![Physical path](https://user-images.githubusercontent.com/62185825/104755291-353f0c00-5795-11eb-8a61-c907c3adbff2.png)
 * For the **permission** issue, please follow the steps below: 
 1. Right click **Publish** Folder
 2. Select **Property**
