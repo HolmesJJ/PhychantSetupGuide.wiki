@@ -83,7 +83,7 @@ Note:
 
 ## Server Address
 
-Azure Address: 
+Azure Address: http://23.98.68.65/swagger/ui/index (Public IP: 23.98.68.65)
 
 Due to the faster consumption of Azure Credits, we have also set up a backup server
 
