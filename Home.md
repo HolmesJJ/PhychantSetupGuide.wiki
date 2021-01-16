@@ -23,6 +23,24 @@ Attch the database files **enactus.mdf** **enactus_log.ldf** <br>
 
 If the import database unsuccessfully, can write Query Language to create database
 ```
+CREATE DATABASE [enactus]
+
+CREATE TABLE [dbo].[user](
+	[Id] [int] IDENTITY(1,1) PRIMARY KEY NOT NULL,
+	[Username] [varchar](50) NOT NULL,
+	[Name] [varchar](50) NOT NULL,
+	[Password] [varchar](50) NOT NULL,
+	[FirebaseToken] [text] NULL,
+	[Longitude] [float] NOT NULL,
+	[Latitude] [float] NOT NULL
+)
+
+INSERT [dbo].[user] ([Username], [Name], [Password], [FirebaseToken], [Longitude], [Latitude]) VALUES (N'A1234567B', N'Holmes JJ', N'123456', N'cPrMsGr27Mw:APA91bGmzp1xvwtyz5FYK1cr3CNuu_o2mJC5QAcvMKVzkHzmI3lQwbW6kIbG90xGe9x0u3-40hAliKHnTHwblp9zjW8dJHNVoCKF5jalcBCMwyz46GwMAIcD0p0_F77qkX8l1EIOZCPw', 103.81, 1.271)
+INSERT [dbo].[user] ([Username], [Name], [Password], [FirebaseToken], [Longitude], [Latitude]) VALUES (N'C1234567D', N'Zhang Zhiyao', N'123456', N'dWxAAwdxopA:APA91bHUiR1H-09jnItgL8k6X2-5tS14k0FGop1hcCzIDFmNsKBIXPP1GTO6uRFt4OUNTklWyfTwGtIsdToCYkSxKnv3eV2yE3awspfuKsdQUtn1SV3a0e5qAqCnftyutULz6m0NUX6C', 103.809, 1.271)
+INSERT [dbo].[user] ([Username], [Name], [Password], [FirebaseToken], [Longitude], [Latitude]) VALUES (N'Q1234567W', N'Gu Sion', N'123456', NULL, 103.983, 1.345)
+INSERT [dbo].[user] ([Username], [Name], [Password], [FirebaseToken], [Longitude], [Latitude]) VALUES (N'Z1234567X', N'Zi Long', N'123456', NULL, 103.849, 1.38)
+INSERT [dbo].[user] ([Username], [Name], [Password], [FirebaseToken], [Longitude], [Latitude]) VALUES (N'F1234567G', N'Johnson', N'123456', NULL, 103.683, 1.348)
+
 ```
 
 ### Step 4: Deploy Publish Folder
