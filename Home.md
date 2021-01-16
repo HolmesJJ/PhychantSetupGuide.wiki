@@ -87,4 +87,4 @@ Azure Address:
 
 Due to the faster consumption of Azure Credits, we have also set up a backup server
 
-Backup Address: http://47.241.120.210/swagger/ui/index/ (Public IP: 47.241.120.210)
+Backup Address: http://47.241.120.210/swagger/ui/index (Public IP: 47.241.120.210)
