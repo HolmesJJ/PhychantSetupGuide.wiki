@@ -50,6 +50,7 @@ https://youtu.be/qDoeM2TI0Hk?t=223
 [Deployment Guide](https://www.youtube.com/watch?v=qDoeM2TI0Hk&t=223)
 <br>
 Note:
+* Remove the **Default Web Site**
 * The **Physical path** should be the path of the **Publish** Folder
 <br><br>
 ![Physical path](https://user-images.githubusercontent.com/62185825/104755291-353f0c00-5795-11eb-8a61-c907c3adbff2.png)
@@ -59,7 +60,9 @@ Note:
 3. Click **Edit**
 4. Click **Add**
 5. Enter **Everyone**
-6. Click **Apply**
+6. Tick **Full Control**
+7. Click **Apply**
+[Permission Guide](https://www.softwareok.com/?seite=faq-Windows-7&faq=105)
 
 ### Step 5: Test the system
 Try the link http://localhost/swagger/ui/index
