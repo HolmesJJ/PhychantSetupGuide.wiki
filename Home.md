@@ -25,6 +25,8 @@ If the import database unsuccessfully, can write Query Language to create databa
 ```
 CREATE DATABASE [enactus]
 
+USE [enactus]
+
 CREATE TABLE [dbo].[user](
 	[Id] [int] IDENTITY(1,1) PRIMARY KEY NOT NULL,
 	[Username] [varchar](50) NOT NULL,
