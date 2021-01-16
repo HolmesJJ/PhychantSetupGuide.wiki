@@ -46,7 +46,8 @@ INSERT [dbo].[user] ([Username], [Name], [Password], [FirebaseToken], [Longitude
 ```
 
 ### Step 4: Deploy Publish Folder
-https://youtu.be/qDoeM2TI0Hk?t=223
+Unzip **Publish.zip**
+<br>
 [Deployment Guide](https://www.youtube.com/watch?v=qDoeM2TI0Hk&t=223)
 <br>
 Note:
@@ -67,7 +68,7 @@ Note:
 ### Step 5: Test the system
 Try the link http://localhost/swagger/ui/index
 
-### Step 6: Set up the Azure Virtual Machines so that the system is public to everyone
+### Step 6: Set up the Azure Virtual Machines so that the IP address is public to everyone
 
 ## Install APP
 
