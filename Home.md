@@ -54,7 +54,7 @@ Note:
 * The **Physical path** should be the path of the **Publish** Folder
 <br><br>
 ![Physical path](https://user-images.githubusercontent.com/62185825/104755291-353f0c00-5795-11eb-8a61-c907c3adbff2.png)
-* For the **permission** issue, please follow the steps below: 
+* For the **permission** issue, please follow the steps below [Permission Guide](https://www.softwareok.com/?seite=faq-Windows-7&faq=105): 
 1. Right click **Publish** Folder
 2. Select **Property**
 3. Click **Edit**
@@ -62,7 +62,7 @@ Note:
 5. Enter **Everyone**
 6. Tick **Full Control**
 7. Click **Apply**
-[Permission Guide](https://www.softwareok.com/?seite=faq-Windows-7&faq=105)
+
 
 ### Step 5: Test the system
 Try the link http://localhost/swagger/ui/index
