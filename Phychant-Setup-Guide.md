@@ -86,6 +86,13 @@ Note:
 * **It is impossblie to turn on the both front and back cameras on the android device at the same time**, so the **Object Detection Feature** require an **Type-C external camera**. Once the Type-C external camera is plugged in, the Object Detection Feature will be activated
 * **Muscle Sensor Feature** require the **Muscle Sensor Kits** created by us
 
+## Usage of APP
+
+|  User 1   | User 2 |
+|  ----  | ----  |
+| Username: A1234567B  | Username: C1234567D |
+| Password: 123456  | Password: 123456 |
+
 ## Server Address
 
 Azure Address: http://23.98.68.65/swagger/ui/index (Public IP: 23.98.68.65)
