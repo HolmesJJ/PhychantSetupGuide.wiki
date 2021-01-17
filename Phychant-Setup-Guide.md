@@ -73,9 +73,9 @@ Try the link http://localhost/swagger/ui/index
 ## Install APP
 
 Prerequisite
-* **Type-C External Camera**
-* **Muscle Sensor Kits**
-* **Microphone** (Optional)
+* **app-debug1.apk** for Azure Server
+* **app-debug2.apk** for Backup Server 1
+* **app-debug3.apk** for Backup Server 2
 
 ### Install the APP on the Android device, make sure all the permissions are allowed (Some Android devices do not automatically apply for permissions)
 <br>
@@ -89,8 +89,9 @@ Note:
 ## Usage of APP
 
 Prerequisite
-* **app-debug1.apk** for Azure Server
-* **app-debug2.apk** for Backup Server 1
+* **Type-C External Camera**
+* **Muscle Sensor Kits**
+* **Microphone** (Optional)
 
 [Usage Guide](https://1drv.ms/u/s!AsRFK-pQ6j7Rh3bVLQPBfB6Qx1GA?e=QUdIGC)
 
