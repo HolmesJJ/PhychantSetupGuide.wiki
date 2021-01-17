@@ -1,3 +1,7 @@
+## Brief Introduction
+
+Install the **app-debug1.apk** on two Android Devices and test it :)
+
 ## Set Up backend system on Azure Virtual Machines
 
 Prerequisite
@@ -95,7 +99,7 @@ Prerequisite
 
 [Usage Guide](https://1drv.ms/u/s!AsRFK-pQ6j7Rh3bVLQPBfB6Qx1GA?e=QUdIGC)
 
-* Install the APP on two Android device with two different accounts as shown below, then try to chat with each other
+* Install the APP on two Android devices with two different accounts as shown below, then try to chat with each other
 * Eyes Calibration: Gazing at the red dots by sequential order at calibration part
 
 |  User 1 | User 2 |
