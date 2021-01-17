@@ -76,7 +76,7 @@ Prerequisite
 * **app-debug1.apk** for Azure Address
 * **app-debug2.apk** for Backup Address
 
-### Install the APP on the Android device, make sure all the permissions are allowed (Some Android devices like do not automatically apply for permissions)
+### Install the APP on the Android device, make sure all the permissions are allowed (Some Android devices do not automatically apply for permissions)
 <br>
 <img width="300" alt="permissions" src="https://user-images.githubusercontent.com/62185825/104830168-294b6b00-58b7-11eb-9ac9-6feaff636e56.jpg">
 <img width="300" alt="permissions" src="https://user-images.githubusercontent.com/62185825/104830213-93641000-58b7-11eb-925c-72a9d9d52b7e.jpg">
