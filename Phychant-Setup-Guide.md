@@ -1,6 +1,6 @@
 ## Brief Introduction
 
-Install the **app-debug1.apk** on two Android Devices and test it :)
+Install the **app-debug1.apk** on two Android Devices, login with two different accounts and test them :)
 
 ## Set Up backend system on Azure Virtual Machines
 
