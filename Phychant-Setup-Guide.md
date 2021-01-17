@@ -88,7 +88,12 @@ Note:
 
 ## Usage of APP
 
-|  User 1   | User 2 |
+[Usage Guide](https://1drv.ms/u/s!AsRFK-pQ6j7Rh3bVLQPBfB6Qx1GA?e=QUdIGC)
+
+* Install the APP on two Android device with two different accounts as shown below, then try to chat with each other
+* Eyes Calibration: Gazing at the red dots by sequential order at calibration part
+
+|  User 1 | User 2 |
 |  ----  | ----  |
 | Username: A1234567B  | Username: C1234567D |
 | Password: 123456  | Password: 123456 |
