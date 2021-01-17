@@ -73,8 +73,9 @@ Try the link http://localhost/swagger/ui/index
 ## Install APP
 
 Prerequisite
-* **app-debug1.apk** for Azure Address
-* **app-debug2.apk** for Backup Address
+* **app-debug1.apk** for Azure Server
+* **app-debug2.apk** for Backup Server 1
+* **app-debug3.apk** for Backup Server 2
 
 ### Install the APP on the Android device, make sure all the permissions are allowed (Some Android devices do not automatically apply for permissions)
 <br>
@@ -89,6 +90,4 @@ Note:
 
 Azure Address: http://23.98.68.65/swagger/ui/index (Public IP: 23.98.68.65)
 
-Due to the faster consumption of Azure Credits, we have also set up a backup server
-
-Backup Address: http://47.241.120.210/swagger/ui/index (Public IP: 47.241.120.210)
+Due to the faster consumption of Azure Credits, we have also set up two backup servers
