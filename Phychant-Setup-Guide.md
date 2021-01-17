@@ -73,7 +73,7 @@ Try the link http://localhost/swagger/ui/index
 ## Install APP
 
 Prerequisite
-* **Type-C external camera**
+* **Type-C External Camera**
 * **Muscle Sensor Kits**
 * **Microphone** (Optional)
 
@@ -83,7 +83,7 @@ Prerequisite
 <img width="300" alt="permissions" src="https://user-images.githubusercontent.com/62185825/104830213-93641000-58b7-11eb-925c-72a9d9d52b7e.jpg">
 
 Note:
-* **It is impossblie to turn on the both front and back cameras on the android device at the same time**, so the **Object Detection Feature** require an **Type-C external camera**. Once the Type-C external camera is plugged in, the Object Detection Feature will be activated
+* **It is impossblie to turn on the both front and back cameras on the android device at the same time**, so the **Object Detection Feature** require an **Type-C External Camera**. Once the Type-C External Camera is plugged in, the Object Detection Feature will be activated
 * **Muscle Sensor Feature** require the **Muscle Sensor Kits** created by us
 
 ## Usage of APP
