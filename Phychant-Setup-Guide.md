@@ -101,6 +101,7 @@ Prerequisite
 
 * Install the APP on two Android devices with two different accounts as shown below, then try to chat with each other
 * Eyes Calibration: Gazing at the red dots by sequential order at calibration part
+* Speech to Text: Click the microphone at the bottom (change to red color), speak, wait for a while, the APP Will automatically convert speech to text (change to black color)
 * If the message is not sent successfully, try to **kill both APPs and launch them again** (Sometimes the token is not updated in time)
 
 |  User 1 | User 2 |
