@@ -1,7 +1,3 @@
-## Brief Introduction
-
-Install the **app-debug1.apk** on two Android Devices, login with two different accounts and test them :)
-
 ## Set Up backend system on Azure Virtual Machines
 
 Prerequisite
@@ -111,10 +107,4 @@ Prerequisite
 
 ## Server Address
 
-Azure Address: http://23.98.68.65/swagger/ui/index (Public IP: 23.98.68.65)
-
-Due to the faster consumption of Azure Credits, we have also set up two backup servers.
-
-Backup Server 1: http://47.241.120.210/swagger/ui/index (Public IP: 47.241.120.210)
-<br>
-Backup Server 2: http://47.241.35.144/api/Account/ (Public IP: 47.241.35.144)
+Azure Address: http://52.148.79.173/swagger/ui/index (Public IP: 52.148.79.173)
