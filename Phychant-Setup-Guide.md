@@ -70,14 +70,9 @@ Try the link http://localhost/swagger/ui/index
 
 ### Step 6: Set up the Azure Virtual Machines so that the IP address is public to everyone
 
-## Install APP
+## Build and Install APP
 
-Prerequisite
-* **app-debug1.apk** for Azure Server
-* **app-debug2.apk** for Backup Server 1
-* **app-debug3.apk** for Backup Server 2
-
-### Install the APP on the Android device, make sure all the permissions are allowed (Some Android devices do not automatically apply for permissions)
+### Build and Install the APP on the Android device, make sure all the permissions are allowed (Some Android devices do not automatically apply for permissions)
 <br>
 <img width="300" alt="permissions" src="https://user-images.githubusercontent.com/62185825/104830168-294b6b00-58b7-11eb-9ac9-6feaff636e56.jpg">
 <img width="300" alt="permissions" src="https://user-images.githubusercontent.com/62185825/104830213-93641000-58b7-11eb-925c-72a9d9d52b7e.jpg">
@@ -95,7 +90,7 @@ Prerequisite
 
 [Usage Guide](https://1drv.ms/u/s!AsRFK-pQ6j7Rh3bVLQPBfB6Qx1GA?e=QUdIGC)
 
-* Install the APP on two Android devices with two different accounts as shown below, then try to chat with each other
+* Build and install the APP on two Android devices with two different accounts as shown below, then try to chat with each other
 * Eyes Calibration: Gazing at the red dots by sequential order at calibration part
 * Speech to Text: Click the microphone at the bottom (change to red color), speak, wait for a while, the APP will automatically convert speech to text (change to black color)
 * If the message is not sent successfully, try to **kill both APPs and launch them again** (Sometimes the token is not updated in time)
